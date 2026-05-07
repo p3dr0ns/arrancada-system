@@ -181,20 +181,21 @@ export function DashboardPage() {
             onChange={createForm.handleChange}
           />
           <div className="flex gap-3">
-            <button
+            <Button
               type="button"
               onClick={() => setShowCreateModal(false)}
-              className="btn-secondary flex-1"
+              variant="secondary"
+              className="flex-1"
             >
               Cancelar
-            </button>
-            <button
+            </Button>
+            <Button
               type="submit"
               isLoading={createForm.isSubmitting}
-              className="btn-primary flex-1"
+              className="flex-1"
             >
               Criar
-            </button>
+            </Button>
           </div>
         </form>
       </Modal>

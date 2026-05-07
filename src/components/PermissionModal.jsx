@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
-import { Modal } from './Modal'
-import { Button } from './UI'
+import { Modal, Button } from './index'
 
 export function PermissionModal({ isOpen, onClose, users, onUpdatePermission }) {
   return (

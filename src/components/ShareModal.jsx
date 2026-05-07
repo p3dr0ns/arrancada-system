@@ -1,8 +1,7 @@
 import React, { useState } from 'react'
 import { motion } from 'framer-motion'
 import { Share2, Copy, MessageCircle, Mail } from 'lucide-react'
-import { Modal } from './Modal'
-import { Button } from './UI'
+import { Modal, Button } from './index'
 import { generateWhatsAppMessage, generateShareLink, copyToClipboard, formatPhoneNumber, generateWhatsAppLink } from '../utils/shareUtils'
 import toast from 'react-hot-toast'
 

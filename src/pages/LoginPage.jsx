@@ -3,7 +3,7 @@ import { useNavigate, Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { useAuth } from '../hooks/useAuth'
 import { useForm } from '../hooks/useForm'
-import { Button, Input } from '../components/UI'
+import { Button, Input } from '../components'
 import { Mail, Lock, Loader } from 'lucide-react'
 import toast from 'react-hot-toast'
 

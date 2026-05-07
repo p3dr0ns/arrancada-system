@@ -157,9 +157,9 @@ export function ChampionshipPage() {
             title="Campeonato não encontrado"
             message="O campeonato que você procura não existe ou foi deletado."
             action={
-              <button onClick={() => navigate('/dashboard')} className="btn-primary">
+              <Button onClick={() => navigate('/dashboard')}>
                 Voltar ao Dashboard
-              </button>
+              </Button>
             }
           />
         </div>
@@ -345,12 +345,12 @@ export function ChampionshipPage() {
             onChange={addPilotForm.handleChange}
           />
           <div className="flex gap-3">
-            <button type="button" onClick={() => setShowAddPilotModal(false)} className="btn-secondary flex-1">
+            <Button type="button" onClick={() => setShowAddPilotModal(false)} variant="secondary" className="flex-1">
               Cancelar
-            </button>
-            <button type="submit" className="btn-primary flex-1">
+            </Button>
+            <Button type="submit" className="flex-1">
               Adicionar
-            </button>
+            </Button>
           </div>
         </form>
       </Modal>

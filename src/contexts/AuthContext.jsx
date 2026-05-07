@@ -7,7 +7,7 @@ import {
   onAuthStateChanged,
   GoogleAuthProvider,
 } from 'firebase/auth'
-import { auth } from './config'
+import { auth } from '../firebase/config'
 import { setUserProfile } from '../services/userService'
 
 export const AuthContext = createContext()
