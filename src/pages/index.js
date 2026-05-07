@@ -1,0 +1,6 @@
+export { LoginPage } from './LoginPage'
+export { DashboardPage } from './DashboardPage'
+export { ChampionshipPage } from './ChampionshipPage'
+export { PermissionsPage } from './PermissionsPage'
+export { HistoryPage } from './HistoryPage'
+export { ProtectedRoute } from './ProtectedRoute'

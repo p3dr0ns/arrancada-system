@@ -1,0 +1,20 @@
+root = true
+
+[*.{js,jsx,ts,tsx}]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+max_line_length = 100
+quote_type = single
+trailing_comma = es5
+indent_brace_style = 1TBS
+spaces_around_operators = true
+
+[*.{json,yml,yaml}]
+indent_style = space
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
